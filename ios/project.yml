@@ -1,0 +1,29 @@
+name: PixSync
+options:
+  bundleIdPrefix: app.pixsync
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PixSync:
+    type: application
+    platform: iOS
+    scheme: {}
+    sources: [Sources, Assets.xcassets]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: PixSync
+        CFBundleShortVersionString: "3.0"
+        CFBundleVersion: "4"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSPhotoLibraryUsageDescription: PixSync reads your photos and videos to copy them to your Pixel.
+        NSPhotoLibraryAddUsageDescription: PixSync saves files sent from your Pixel.
+        NSLocalNetworkUsageDescription: PixSync finds your Pixel on your Wi-Fi.
+        NSBonjourServices: [_pixsync._tcp]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.pixsync
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
